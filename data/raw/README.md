@@ -1,0 +1,1 @@
+The ENEMDU microdata are publicly available from the National Institute of Statistics and Census of Ecuador (INEC) at https://www.ecuadorencifras.gob.ec. Download the files for July 2022, 2023, 2024, and 2025, and place them in this folder before running the scripts.
