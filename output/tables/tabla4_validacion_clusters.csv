@@ -1,0 +1,10 @@
+Prueba,Resultado
+Silueta promedio,0.494
+K-means vs PAM (ARI),1
+ARI (scores vs curvas),0.501
+Bootstrap Jaccard (k=3),1
+ANOVA funcional F,38.29
+ANOVA funcional p,< 0.00000000000000022
+Eta-cuadrado funcional (η²),0.793
+MANOVA Pillai,0.933
+MANOVA p,0.0000362
